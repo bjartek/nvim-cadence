@@ -20,7 +20,7 @@ return {
       command = ":normal gg=G''",
     })
     -- startup the cadence shared lspconfig
-    require("lspconfig").cadence.setup({
+    vim.lsp.config('cadence', {
       init_options = {
         -- i like to set this since we use access(account) quite a lot and this does not throw an error when that happends
         accessCheckMode = "none",
